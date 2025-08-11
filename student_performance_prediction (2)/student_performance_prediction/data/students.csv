@@ -1,0 +1,61 @@
+StudentID, Age, Gender, ParentQualification, StudyTime, Attendance, ExamScores, SocioEconomicStatus, PerformanceCategory
+1, 19, M, Graduate, 2, 85, 75, Low, Good
+2, 20, F, HighSchool, 3, 90, 80, Medium, Good
+3, 18, M, None, 1, 60, 50, Low, Average
+4, 21, F, Graduate, 2, 95, 88, High, Good
+5, 17, M, HighSchool, 1, 75, 60, Medium, At Risk
+6, 22, F, Graduate, 4, 92, 85, Low, Good
+7, 19, M, None, 2, 80, 65, Medium, Good
+8, 20, F, HighSchool, 3, 85, 70, Low, Average
+9, 21, M, Graduate, 5, 100, 90, High, Good
+10, 22, F, None, 1, 50, 40, Low, At Risk
+11, 19, M, Graduate, 3, 80, 72, Medium, Good
+12, 18, F, HighSchool, 2, 70, 55, Low, Average
+13, 17, M, Graduate, 4, 95, 85, High, Good
+14, 20, F, None, 1, 60, 45, Low, At Risk
+15, 21, M, HighSchool, 3, 80, 75, Medium, Good
+16, 19, F, Graduate, 2, 85, 78, Low, Good
+17, 20, M, HighSchool, 4, 90, 82, Medium, Good
+18, 17, F, None, 3, 80, 67, Low, Average
+19, 18, M, Graduate, 5, 95, 88, High, Good
+20, 21, F, Graduate, 1, 60, 50, Medium, At Risk
+21, 19, M, HighSchool, 2, 75, 70, Low, Average
+22, 20, F, None, 3, 90, 80, High, Good
+23, 21, M, Graduate, 4, 85, 78, Medium, Good
+24, 22, F, None, 1, 65, 55, Low, Average
+25, 17, M, HighSchool, 3, 80, 70, Medium, Good
+26, 18, F, Graduate, 4, 95, 85, High, Good
+27, 19, M, Graduate, 2, 90, 80, Low, Good
+28, 20, F, HighSchool, 5, 95, 90, Medium, Good
+29, 21, M, None, 1, 70, 60, Low, Average
+30, 22, F, Graduate, 3, 85, 75, High, Good
+31, 19, M, HighSchool, 2, 80, 72, Medium, Good
+32, 20, F, Graduate, 3, 85, 80, Low, Good
+33, 17, M, Graduate, 4, 95, 88, High, Good
+34, 21, F, HighSchool, 1, 70, 55, Medium, Average
+35, 18, M, None, 5, 100, 90, Low, Good
+36, 19, F, Graduate, 3, 90, 78, Medium, Good
+37, 22, M, HighSchool, 2, 75, 60, High, Average
+38, 17, F, Graduate, 4, 92, 85, Medium, Good
+39, 21, M, None, 3, 80, 70, Low, Good
+40, 19, F, HighSchool, 1, 65, 50, Medium, At Risk
+41, 20, M, Graduate, 4, 95, 85, Low, Good
+42, 18, F, None, 3, 80, 75, High, Good
+43, 21, M, Graduate, 2, 85, 80, Medium, Good
+44, 22, F, HighSchool, 4, 90, 82, Low, Good
+45, 17, M, Graduate, 5, 95, 90, Medium, Good
+46, 19, F, None, 1, 60, 50, Low, At Risk
+47, 20, M, Graduate, 3, 80, 70, Medium, Average
+48, 21, F, HighSchool, 2, 70, 65, High, Average
+49, 22, M, None, 3, 85, 80, Low, Good
+50, 17, F, Graduate, 4, 95, 85, High, Good
+51, 18, M, HighSchool, 2, 75, 65, Medium, Average
+52, 19, F, None, 3, 80, 75, Low, Good
+53, 20, M, Graduate, 5, 95, 90, Medium, Good
+54, 21, F, HighSchool, 1, 60, 55, Low, At Risk
+55, 22, M, None, 4, 85, 78, High, Good
+56, 17, F, Graduate, 2, 70, 60, Medium, Average
+57, 18, M, HighSchool, 3, 80, 70, Low, Good
+58, 19, F, None, 1, 65, 50, High, At Risk
+59, 20, M, Graduate, 4, 90, 85, Low, Good
+60, 21, F, HighSchool, 2, 75, 65, Medium, Average

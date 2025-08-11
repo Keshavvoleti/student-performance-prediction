@@ -1,0 +1,159 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction History Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background-color: #f7f7f7;
+        }
+        h2 {
+            color: #cc0000;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #ffe6e6;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 8px 16px;
+            background-color: #cc0000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a:hover {
+            background-color: #a80000;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Prediction History Dashboard</h2>
+
+    {% if history %}
+    <table>
+        <thead>
+            <tr>
+                <th>Gender</th>
+                <th>Race</th>
+                <th>Parental Education</th>
+                <th>Lunch</th>
+                <th>Prep</th>
+                <th>Math</th>
+                <th>Reading</th>
+                <th>Writing</th>
+                <th>Prediction</th>
+                <th>Confidence (%)</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in history %}
+            <tr>
+                {% for item in row %}
+                <td>{{ item }}</td>
+                {% endfor %}
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>No prediction records found.</p>
+    {% endif %}
+
+    <a href="/">Back to Home</a>
+</body>
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction History Dashboard</title>
+    <style>
+        body { font-family: Arial; padding: 30px; background: #f4f4f4; }
+        h2 { color: #b30000; }
+        table {
+            width: 100%; border-collapse: collapse; margin-top: 20px; background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 10px; text-align: center; border: 1px solid #ddd;
+        }
+        th {
+            background-color: #ffe6e6; font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        a {
+            margin-top: 20px; display: inline-block; padding: 10px 16px;
+            background: #cc0000; color: white; text-decoration: none; border-radius: 6px;
+        }
+        a:hover {
+            background: #990000;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Prediction History</h2>
+
+{% if history %}
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Race</th>
+            <th>Parental Education</th>
+            <th>Lunch</th>
+            <th>Prep</th>
+            <th>Attendance</th>
+            <th>Math</th>
+            <th>Reading</th>
+            <th>Writing</th>
+            <th>Prediction</th>
+            <th>Confidence (%)</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in history %}
+        <tr>
+            {% for item in row %}
+            <td>{{ item }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>No predictions yet.</p>
+{% endif %}
+
+<a href="/">← Back to Home</a>
+
+</body>
+</html>

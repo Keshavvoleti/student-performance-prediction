@@ -1,0 +1,2 @@
+name,Gender,Race,Parental_Education,Lunch,Prep,attendance,Math,Reading,Writing,Prediction,Confidence,date,time
+keshav,male,group B,associate's degree,standard,completed,65.0,60.0,80.0,20.0,Average,95.0,2025-05-18 16:41:58
